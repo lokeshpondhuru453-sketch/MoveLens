@@ -1,0 +1,13 @@
+[Event "Sample 1"]
+[White "Player A"]
+[Black "Player B"]
+[Result "1-0"]
+
+1. e4 e5 2. Bc4 Nc6 3. Qh5 Nf6 4. Qxf7# 1-0
+
+[Event "Sample 2"]
+[White "Player C"]
+[Black "Player D"]
+[Result "0-1"]
+
+1. f3 e5 2. g4 Qh4# 0-1
